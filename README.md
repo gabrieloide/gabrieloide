@@ -39,13 +39,6 @@ Full-stack e-commerce platform with a modular Minimal API backend and a React st
 * Integrated Stripe Checkout with cryptographically verified webhooks and transactional stock/order reconciliation (`BeginTransactionAsync`).
 * Covered end-to-end authentication, catalog, and checkout flows with automated integration tests using xUnit, `WebApplicationFactory`, an isolated in-memory SQLite database, and a simulated payment gateway.
 
-### [Inventory Management Ecosystem](https://github.com/gabrieloide/InventoryApi) ([iOS Client](https://github.com/gabrieloide/Inventory))
-*C# | .NET 10 | EF Core 10 | PostgreSQL | xUnit | Swift | SwiftUI | SwiftData*
-
-REST API paired with an offline-first native iOS application.
-* Modeled PostgreSQL schemas with unique SKU constraints (`409 Conflict`), an immutable `StockChanges` audit table, DTO validation, and `AsNoTracking` projections.
-* Built a background FIFO synchronization queue in Swift (`@MainActor`) with dependency chaining and non-destructive conflict resolution, verified with xUnit and XCTest.
-
 ---
 
 ## Additional Backend APIs
