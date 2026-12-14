@@ -1,52 +1,60 @@
-# 👋 Hi! I'm Gabrieloide.
+# Gabriel Fuentes
 
-🎮 **Gameplay Programmer** | **Unity Developer**
-Passionate about developing solid game mechanics, interactive systems, and architecture for **Multiplayer** and **VR** projects.
+**Backend Software Engineer (C# / .NET)**
 
-🔹 Focused on **Game Feel**, combat systems, and procedural logic.  
-🔹 Capable of developing support tools, automation, and game backends.  
-🔹 Hands-on experience integrating **Docker, Firebase, and SQL** in game production environments.
+Software engineer with 5 years of experience in C#, focused on building reliable backend APIs with ASP.NET Core (.NET 10), Entity Framework Core, Dapper, and PostgreSQL. Experienced in API design, relational performance tuning, distributed caching, security, and automated integration testing.
 
-🚀 My goal is to build robust and scalable game systems, solving technical challenges from core gameplay to infrastructure.
-
-📫 **Contact:** [gabrielfuentes7312@gmail.com](mailto:gabrielfuentes7312@gmail.com)
-
-# 💻 Tech Stack:
-
-### 🎮 Game Development Core
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### 🌐 Backend & Infrastructure (Multiplayer Support)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🛠 Tools & Workflow
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E)
-
-# 📊 GitHub Stats:
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=gabrieloide&show_icons=true&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Gabriel Stats" />
-</p>
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieloide&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Gabriel Languages" />
-</p>
+[Portfolio](https://gabrieloide.vercel.app) | [LinkedIn](https://linkedin.com/in/gabrieloide) | [Email](mailto:gabrielfuentes7312@gmail.com)
 
 ---
 
-# 🎮 Featured Projects:
+## Tech Stack
 
-| **Truco Definitivo** | **El Silbón** | **Retro Sound Synthesizer** | **Horse Dicing** |
-| :---: | :---: | :---: | :---: |
-| [![Truco Definitivo](https://raw.githubusercontent.com/gabrieloide/gabrieloide/master/Assets/Truco%20Logo.png)](https://github.com/gabrieloide/Truco-Definitivo) | [![El Silbón](https://img.itch.zone/aW1nLzE4MzA2NzUxLnBuZw==/315x250%23c/5xw5Eo.png)](https://github.com/gabrieloide/el-silbon) | [![Retro Sound Synthesizer](https://raw.githubusercontent.com/gabrieloide/Retro-Sound-Synthesizer/main/Assets/Documentation/Banner.png)](https://github.com/gabrieloide/Retro-Sound-Synthesizer) | [![Horse Dicing](https://raw.githubusercontent.com/gabrieloide/gabrieloide/master/Assets/Horse%20Dicing%20Logo.png)](https://play.google.com/store/apps/details?id=com.alexis.horsedicing) |
-| [📂 View Code](https://github.com/gabrieloide/Truco-Definitivo) | [📂 View Code](https://github.com/gabrieloide/el-silbon) | [📂 View Code](https://github.com/gabrieloide/Retro-Sound-Synthesizer) | [🚀 View on Play Store](https://play.google.com/store/apps/details?id=com.alexis.horsedicing) |
-| *Card Game / Multiplayer* | *Horror Tech Demo* | *Editor Tooling / Audio Synth* | *Racing / Multiplayer* |
-| **Turn-based logic** and state synchronization. | 3D audio implementation and event triggers. | **Procedural 8/16-bit Synthesis** and **WAV Exporter**. | Racing logic and **Docker Backend**. |
+**Backend and Data**
+C#, .NET 10, ASP.NET Core Minimal APIs, Entity Framework Core 10, Dapper, PostgreSQL, SQLite, Redis (`HybridCache`), OpenAPI / Scalar
 
-| **Pío the Chick** | **One-Way Down** | **Ebbing Tides** | |
-| :---: | :---: | :---: | :---: |
-| [![Pío the Chick](https://raw.githubusercontent.com/gabrieloide/gabrieloide/master/Assets/Pio%20the%20chick%20Logo.png)](https://github.com/gabrieloide/pio-the-chick) | [![One-Way Down](https://img.itch.zone/aW1nLzI2OTI4Njc5LnBuZw==/315x250%23c/%2Blb%2FHT.png)](https://github.com/gabrieloide/one-way-down) | [![Ebbing Tides](https://img.itch.zone/aW1nLzI3MzI2MDkzLnBuZw==/original/KoqIR1.png)](https://github.com/gabrieloide/MicroJam-Tides) | |
-| [📂 View Code](https://github.com/gabrieloide/pio-the-chick) | [📂 View Code](https://github.com/gabrieloide/MiniJam209Deep) | [📂 View Code](https://github.com/gabrieloide/MicroJam-Tides) | |
-| *Roguelike / Farm* | *1-Bit Retro / Platformer* | *3D Diorama / Card Game* | |
-| Combat system and Power-up logic. | **Modular Architecture** and **DOTween** juice. | **Dynamic Weather System** and **Stat Degradation**. | |
+**Architecture, Security and Testing**
+REST API Design, Keyset Pagination, Idempotency, Optimistic Concurrency (`xmin`), FluentValidation, JWT and Refresh Token Rotation, Argon2id, OWASP Resource Authorization, xUnit, `WebApplicationFactory`
+
+**Additional Experience**
+TypeScript, React, Swift (SwiftUI, SwiftData), Unity (C#, DOTS ECS, Mirror), Git, GitHub Actions, Python
 
 ---
+
+## Featured Backend Projects
+
+### [Fitness Workout Tracker API](https://github.com/gabrieloide/fitness-workout-tracker)
+*C# | .NET 10 | ASP.NET Core Minimal APIs | EF Core 10 | Dapper | PostgreSQL | Redis*
+
+Production-oriented REST API for workout logging, exercise catalogs, and exercise history reporting.
+* Designed composite B-Tree indexes validated with `EXPLAIN ANALYZE` on a 1.5M-row local test dataset (`0.209 ms` vs `40.0 ms` compared to the unindexed query) and paired `EF.CompileAsyncQuery` with keyset pagination (`~0.55 ms` across 4,000 benchmark runs).
+* Implemented `HybridCache` (L1 in-memory + L2 Redis) with stampede protection (`20` concurrent cold requests resolved with `1` SQL query), optimistic concurrency via PostgreSQL `xmin` (`409 Conflict`), `Idempotency-Key` filtering, API versioning (`v1`/`v2`), RFC 7807 `ProblemDetails`, and OpenAPI 3.1 documentation with Scalar.
+* Built security controls including `Argon2id` password hashing, short-lived JWTs with rotating refresh tokens and family revocation on reuse, resource-based ownership authorization (`403 Forbidden`), strict CORS, and security headers.
+
+### [Nexus Commerce (E-Commerce API)](https://github.com/gabrieloide/E-Commerce-API)
+*C# | .NET 10 | EF Core 10 | SQLite | Stripe | xUnit | React 19 | TypeScript*
+
+Full-stack e-commerce platform with a modular Minimal API backend and a React storefront.
+* Structured domain route groups, role-based JWT authentication (`Admin`, `Customer`), and a generic `FluentValidation` pipeline using `IEndpointFilter`.
+* Integrated Stripe Checkout with cryptographically verified webhooks and transactional stock/order reconciliation (`BeginTransactionAsync`).
+* Covered end-to-end authentication, catalog, and checkout flows with automated integration tests using xUnit, `WebApplicationFactory`, an isolated in-memory SQLite database, and a simulated payment gateway.
+
+### [Inventory Management Ecosystem](https://github.com/gabrieloide/InventoryApi) ([iOS Client](https://github.com/gabrieloide/Inventory))
+*C# | .NET 10 | EF Core 10 | PostgreSQL | xUnit | Swift | SwiftUI | SwiftData*
+
+REST API paired with an offline-first native iOS application.
+* Modeled PostgreSQL schemas with unique SKU constraints (`409 Conflict`), an immutable `StockChanges` audit table, DTO validation, and `AsNoTracking` projections.
+* Built a background FIFO synchronization queue in Swift (`@MainActor`) with dependency chaining and non-destructive conflict resolution, verified with xUnit and XCTest.
+
+---
+
+## Additional Backend APIs
+
+| Repository | Stack | Highlights |
+| :--- | :--- | :--- |
+| [ExpenseTrackerApi](https://github.com/gabrieloide/ExpenseTrackerApi) | C#, .NET 10, EF Core, Identity, xUnit | Personal finance REST API with ASP.NET Core Identity, JWT, per-user data isolation, RFC 7807 `ProblemDetails`, integration tests, and GitHub Actions CI. |
+| [Blogging-Platform-API](https://github.com/gabrieloide/Blogging-Platform-API) | C#, .NET 10, EF Core, SQLite, xUnit | Full RESTful blogging API with relational modeling (posts, categories, tags, comments), RFC 7807 `ProblemDetails`, integration tests, and GitHub Actions CI. |
+
+---
+
+More projects (including native Apple tools and C# / Unity systems) are available on [gabrieloide.vercel.app](https://gabrieloide.vercel.app).
